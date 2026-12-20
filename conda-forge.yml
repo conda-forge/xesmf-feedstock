@@ -1,6 +1,6 @@
 conda_forge_output_validation: true
 bot:
-  inspection: update-grayskull
+  inspection: update
 github:
   branch_name: main
   tooling_branch_name: main
